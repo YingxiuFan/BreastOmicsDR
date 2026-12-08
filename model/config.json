@@ -1,0 +1,73 @@
+{
+  "seeds": [
+    20261008
+  ],
+  "folds": 5,
+  "validation_ratio": 0.2,
+  "hidden_dim": 128,
+  "dropout": 0.1,
+  "pretrain": {
+    "learning_rate": 0.001,
+    "max_epochs": 200,
+    "min_epochs": 3,
+    "patience": 10,
+    "min_delta": 1e-05,
+    "batch_size": 128,
+    "effective_batch_size": 1024,
+    "weight_decay": 0.0001,
+    "clip_grad_norm": 1.0
+  },
+  "finetune": {
+    "learning_rates": [
+      0.0003
+    ],
+    "max_epochs": 200,
+    "min_epochs": 10,
+    "patience": 10,
+    "min_delta": 1e-05,
+    "batch_size": 128,
+    "effective_batch_size": 1024,
+    "weight_decay": 0.0001,
+    "clip_grad_norm": 1.0
+  },
+  "target_contracts": {
+    "coderdata": {
+      "endpoint": "IC50",
+      "scale": "log10_uM",
+      "version": 1,
+      "route": "coderdata",
+      "source_field": "fit_ic50",
+      "formula": "response = mean(fit_ic50)",
+      "aggregation": "mean of native log targets within source, cell, drug and assay",
+      "population": "raw gdscv2 IC50 records; no AUC membership or availability condition",
+      "direction": "lower means more sensitive",
+      "cap": null,
+      "missing_labels": "delete missing/nonfinite IC50; delete nonpositive molar IC50",
+      "coderdata_qc": "same-experiment fit_r2 >= 0.8"
+    }
+  },
+  "flexpert": {
+    "window_size": 32,
+    "slide_step": 16,
+    "attention_dim": 64
+  },
+  "representation_pretrain": {
+    "learning_rate": 0.001,
+    "max_epochs": 200,
+    "min_epochs": 3,
+    "patience": 10,
+    "min_delta": 1e-05,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "clip_grad_norm": 1.0
+  },
+  "omics_source": "Sanger_preferred_expression",
+  "cove": {
+    "latent_dim": 64,
+    "encoder_hidden": 128,
+    "kl_weight": 0.01,
+    "cross_weight": 0.1,
+    "adversarial_weight": 0.01,
+    "contrastive_weight": 1.0
+  }
+}
