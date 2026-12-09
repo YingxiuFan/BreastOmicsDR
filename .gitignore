@@ -3,6 +3,3 @@ __pycache__/
 .venv/
 *.egg-info/
 outputs/
-/datasets/**
-!/datasets/**/
-!/datasets/**/.gitkeep

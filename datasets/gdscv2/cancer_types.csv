@@ -1,0 +1,697 @@
+cell_id,cancer_type
+gdscv2:1016,Non-Small Cell Lung Carcinoma
+gdscv2:1017,Gastric Carcinoma
+gdscv2:1018,Head and Neck Carcinoma
+gdscv2:1019,Head and Neck Carcinoma
+gdscv2:1020,Pancreatic Carcinoma
+gdscv2:1022,Esophageal Squamous Cell Carcinoma
+gdscv2:1060,Burkitt's Lymphoma
+gdscv2:1061,Gastric Carcinoma
+gdscv2:1062,Small Cell Lung Carcinoma
+gdscv2:1119,Prostate Carcinoma
+gdscv2:1121,Melanoma
+gdscv2:1122,Ovarian Carcinoma
+gdscv2:1174,Endometrial Carcinoma
+gdscv2:1175,Ovarian Carcinoma
+gdscv2:1176,Colorectal Carcinoma
+gdscv2:1178,T-Lymphoblastic Leukemia
+gdscv2:1231,Non-Small Cell Lung Carcinoma
+gdscv2:1232,Breast Carcinoma
+gdscv2:1233,Ovarian Carcinoma
+gdscv2:1234,Colorectal Carcinoma
+gdscv2:1235,Gastric Carcinoma
+gdscv2:125,Osteosarcoma
+gdscv2:1289,Colorectal Carcinoma
+gdscv2:1290,Mesothelioma
+gdscv2:1291,Hodgkin's Lymphoma
+gdscv2:1292,B-Lymphoblastic Leukemia
+gdscv2:1294,Non-Small Cell Lung Carcinoma
+gdscv2:1348,Colorectal Carcinoma
+gdscv2:1349,Endometrial Carcinoma
+gdscv2:1350,B-Lymphoblastic Leukemia
+gdscv2:1351,B-Lymphoblastic Leukemia
+gdscv2:1390,Gastric Carcinoma
+gdscv2:1393,Colorectal Carcinoma
+gdscv2:1398,Esophageal Carcinoma
+gdscv2:1399,Colorectal Carcinoma
+gdscv2:1401,T-Lymphoblastic Leukemia
+gdscv2:1402,T-Lymphoblastic Leukemia
+gdscv2:1403,B-Lymphoblastic Leukemia
+gdscv2:142,Glioblastoma
+gdscv2:1433,Colorectal Carcinoma
+gdscv2:1442,Colorectal Carcinoma
+gdscv2:1447,Kidney Carcinoma
+gdscv2:1450,Colorectal Carcinoma
+gdscv2:1451,Gastric Carcinoma
+gdscv2:1453,Colorectal Carcinoma
+gdscv2:1454,Small Cell Lung Carcinoma
+gdscv2:1455,Non-Small Cell Lung Carcinoma
+gdscv2:1456,Small Cell Lung Carcinoma
+gdscv2:1458,Small Cell Lung Carcinoma
+gdscv2:1459,Mesothelioma
+gdscv2:1460,Colorectal Carcinoma
+gdscv2:1461,Gastric Carcinoma
+gdscv2:1463,Colorectal Carcinoma
+gdscv2:15,Colorectal Carcinoma
+gdscv2:151,Oral Cavity Carcinoma
+gdscv2:1516,Chondrosarcoma
+gdscv2:152,Colorectal Carcinoma
+gdscv2:153,Mesothelioma
+gdscv2:154,Mesothelioma
+gdscv2:155,Mesothelioma
+gdscv2:156,Mesothelioma
+gdscv2:1564,Burkitt's Lymphoma
+gdscv2:1566,Breast Carcinoma
+gdscv2:1567,Breast Carcinoma
+gdscv2:1568,Burkitt's Lymphoma
+gdscv2:1569,Colorectal Carcinoma
+gdscv2:157,Colorectal Carcinoma
+gdscv2:1571,Colorectal Carcinoma
+gdscv2:16,Glioblastoma
+gdscv2:160,Hepatocellular Carcinoma
+gdscv2:1618,Endometrial Carcinoma
+gdscv2:1619,Cervical Carcinoma
+gdscv2:162,Thyroid Gland Carcinoma
+gdscv2:1620,Breast Carcinoma
+gdscv2:1622,Burkitt's Lymphoma
+gdscv2:1623,Glioblastoma
+gdscv2:1625,Ovarian Carcinoma
+gdscv2:1656,Endometrial Carcinoma
+gdscv2:1657,Squamous Cell Lung Carcinoma
+gdscv2:1660,Small Cell Lung Carcinoma
+gdscv2:1661,Small Cell Lung Carcinoma
+gdscv2:1662,Gastric Carcinoma
+gdscv2:1664,Pancreatic Carcinoma
+gdscv2:1665,Colorectal Carcinoma
+gdscv2:1666,Endometrial Carcinoma
+gdscv2:1667,B-Lymphoblastic Leukemia
+gdscv2:1668,Osteosarcoma
+gdscv2:1669,Other Sarcomas
+gdscv2:167,Ovarian Carcinoma
+gdscv2:1670,Breast Carcinoma
+gdscv2:1674,T-Lymphoblastic Leukemia
+gdscv2:168,Prostate Carcinoma
+gdscv2:1688,Hepatocellular Carcinoma
+gdscv2:1689,Thyroid Gland Carcinoma
+gdscv2:169,Plasma Cell Myeloma
+gdscv2:1696,Oral Cavity Carcinoma
+gdscv2:1697,Neuroblastoma
+gdscv2:170,Kidney Carcinoma
+gdscv2:1707,Burkitt's Lymphoma
+gdscv2:1708,Acute Myeloid Leukemia
+gdscv2:171,Glioma
+gdscv2:1710,Non-Cancerous
+gdscv2:1711,Colorectal Carcinoma
+gdscv2:1735,B-Lymphoblastic Leukemia
+gdscv2:1736,T-Cell Non-Hodgkin's Lymphoma
+gdscv2:174,Melanoma
+gdscv2:1740,Non-Cancerous
+gdscv2:1741,Mesothelioma
+gdscv2:175,Kidney Carcinoma
+gdscv2:1754,Glioma
+gdscv2:1756,Glioblastoma
+gdscv2:1759,Non-Small Cell Lung Carcinoma
+gdscv2:1761,Pancreatic Carcinoma
+gdscv2:1766,Non-Small Cell Lung Carcinoma
+gdscv2:177,Breast Carcinoma
+gdscv2:1770,Other Sarcomas
+gdscv2:1774,Neuroblastoma
+gdscv2:1777,Small Cell Lung Carcinoma
+gdscv2:1789,Breast Carcinoma
+gdscv2:179,Melanoma
+gdscv2:1791,Ovarian Carcinoma
+gdscv2:1796,Breast Carcinoma
+gdscv2:18,Neuroblastoma
+gdscv2:1800,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:1801,Colorectal Carcinoma
+gdscv2:1812,Mesothelioma
+gdscv2:1819,Hepatocellular Carcinoma
+gdscv2:1820,Esophageal Squamous Cell Carcinoma
+gdscv2:1823,Glioblastoma
+gdscv2:1824,Hepatocellular Carcinoma
+gdscv2:1828,T-Cell Non-Hodgkin's Lymphoma
+gdscv2:1829,Gastric Carcinoma
+gdscv2:183,Pancreatic Carcinoma
+gdscv2:1832,Small Cell Lung Carcinoma
+gdscv2:1833,Melanoma
+gdscv2:1838,Acute Myeloid Leukemia
+gdscv2:1840,Non-Small Cell Lung Carcinoma
+gdscv2:1841,Non-Small Cell Lung Carcinoma
+gdscv2:1842,Non-Small Cell Lung Carcinoma
+gdscv2:1844,Esophageal Carcinoma
+gdscv2:1845,Ovarian Carcinoma
+gdscv2:1846,Ovarian Carcinoma
+gdscv2:1847,Non-Cancerous
+gdscv2:1849,Rhabdomyosarcoma
+gdscv2:1850,Non-Cancerous
+gdscv2:1852,Non-Small Cell Lung Carcinoma
+gdscv2:1853,Hepatocellular Carcinoma
+gdscv2:1854,Colorectal Carcinoma
+gdscv2:1855,Esophageal Squamous Cell Carcinoma
+gdscv2:1856,Osteosarcoma
+gdscv2:1857,Plasma Cell Myeloma
+gdscv2:1858,Non-Cancerous
+gdscv2:1862,Kidney Carcinoma
+gdscv2:1863,Melanoma
+gdscv2:1864,B-Lymphoblastic Leukemia
+gdscv2:1865,Neuroblastoma
+gdscv2:1867,Non-Small Cell Lung Carcinoma
+gdscv2:1868,Small Cell Lung Carcinoma
+gdscv2:1869,Ovarian Carcinoma
+gdscv2:1870,Chronic Myelogenous Leukemia
+gdscv2:1877,Other Solid Cancers
+gdscv2:1887,Glioblastoma
+gdscv2:1888,Melanoma
+gdscv2:1889,Colorectal Carcinoma
+gdscv2:189,Kidney Carcinoma
+gdscv2:1890,Cervical Carcinoma
+gdscv2:1891,Breast Carcinoma
+gdscv2:1893,Breast Carcinoma
+gdscv2:1894,Melanoma
+gdscv2:190,Kidney Carcinoma
+gdscv2:1901,Ovarian Carcinoma
+gdscv2:1903,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:1906,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:1907,Gastric Carcinoma
+gdscv2:191,Head and Neck Carcinoma
+gdscv2:1913,Neuroblastoma
+gdscv2:1915,Acute Myeloid Leukemia
+gdscv2:1922,Esophageal Squamous Cell Carcinoma
+gdscv2:193,Breast Carcinoma
+gdscv2:194,Pancreatic Carcinoma
+gdscv2:195,Glioblastoma
+gdscv2:197,Small Cell Lung Carcinoma
+gdscv2:198,Melanoma
+gdscv2:199,Melanoma
+gdscv2:200,Chondrosarcoma
+gdscv2:204,Ewing's Sarcoma
+gdscv2:205,Ewing's Sarcoma
+gdscv2:206,Ewing's Sarcoma
+gdscv2:207,Ewing's Sarcoma
+gdscv2:209,Mesothelioma
+gdscv2:210,Mesothelioma
+gdscv2:211,Mesothelioma
+gdscv2:212,Non-Small Cell Lung Carcinoma
+gdscv2:213,Colorectal Carcinoma
+gdscv2:214,Oral Cavity Carcinoma
+gdscv2:217,Head and Neck Carcinoma
+gdscv2:218,Kidney Carcinoma
+gdscv2:219,Breast Carcinoma
+gdscv2:222,Non-Small Cell Lung Carcinoma
+gdscv2:224,Non-Small Cell Lung Carcinoma
+gdscv2:225,Ovarian Carcinoma
+gdscv2:227,Kidney Carcinoma
+gdscv2:228,Glioma
+gdscv2:229,Melanoma
+gdscv2:239,Chondrosarcoma
+gdscv2:243,Esophageal Squamous Cell Carcinoma
+gdscv2:244,Gastric Carcinoma
+gdscv2:245,Ewing's Sarcoma
+gdscv2:246,Ewing's Sarcoma
+gdscv2:247,Ewing's Sarcoma
+gdscv2:248,Ewing's Sarcoma
+gdscv2:249,Ewing's Sarcoma
+gdscv2:250,Biliary Tract Carcinoma
+gdscv2:251,Ewing's Sarcoma
+gdscv2:252,Ewing's Sarcoma
+gdscv2:253,Ewing's Sarcoma
+gdscv2:254,Acute Myeloid Leukemia
+gdscv2:255,Thyroid Gland Carcinoma
+gdscv2:256,Gastric Carcinoma
+gdscv2:258,Neuroblastoma
+gdscv2:259,Kidney Carcinoma
+gdscv2:260,Non-Small Cell Lung Carcinoma
+gdscv2:265,Bladder Carcinoma
+gdscv2:266,Melanoma
+gdscv2:267,Gastric Carcinoma
+gdscv2:268,Gastric Carcinoma
+gdscv2:269,Mesothelioma
+gdscv2:270,Small Cell Lung Carcinoma
+gdscv2:273,Neuroblastoma
+gdscv2:274,Mesothelioma
+gdscv2:275,Non-Small Cell Lung Carcinoma
+gdscv2:276,Other Solid Cancers
+gdscv2:277,Kidney Carcinoma
+gdscv2:278,Non-Small Cell Lung Carcinoma
+gdscv2:281,Kidney Carcinoma
+gdscv2:282,Thyroid Gland Carcinoma
+gdscv2:283,Colorectal Carcinoma
+gdscv2:284,Biliary Tract Carcinoma
+gdscv2:29,Non-Small Cell Lung Carcinoma
+gdscv2:292,T-Lymphoblastic Leukemia
+gdscv2:293,B-Lymphoblastic Leukemia
+gdscv2:295,Neuroblastoma
+gdscv2:296,Melanoma
+gdscv2:299,Ewing's Sarcoma
+gdscv2:300,Glioblastoma
+gdscv2:301,Mesothelioma
+gdscv2:302,B-Lymphoblastic Leukemia
+gdscv2:303,Gastric Carcinoma
+gdscv2:304,Melanoma
+gdscv2:305,Non-Small Cell Lung Carcinoma
+gdscv2:306,Melanoma
+gdscv2:307,Small Cell Lung Carcinoma
+gdscv2:309,Other Solid Cancers
+gdscv2:31,Non-Small Cell Lung Carcinoma
+gdscv2:310,Pancreatic Carcinoma
+gdscv2:311,Hodgkin's Lymphoma
+gdscv2:312,Chronic Myelogenous Leukemia
+gdscv2:314,Squamous Cell Lung Carcinoma
+gdscv2:315,T-Lymphoblastic Leukemia
+gdscv2:316,Small Cell Lung Carcinoma
+gdscv2:317,Small Cell Lung Carcinoma
+gdscv2:318,Breast Carcinoma
+gdscv2:320,Melanoma
+gdscv2:321,Endometrial Carcinoma
+gdscv2:322,Other Sarcomas
+gdscv2:323,Gastric Carcinoma
+gdscv2:324,Neuroblastoma
+gdscv2:325,Kidney Carcinoma
+gdscv2:327,Osteosarcoma
+gdscv2:330,Esophageal Squamous Cell Carcinoma
+gdscv2:331,Esophageal Squamous Cell Carcinoma
+gdscv2:332,Esophageal Squamous Cell Carcinoma
+gdscv2:333,Esophageal Squamous Cell Carcinoma
+gdscv2:334,Esophageal Squamous Cell Carcinoma
+gdscv2:335,Neuroblastoma
+gdscv2:336,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:339,Kidney Carcinoma
+gdscv2:340,Glioblastoma
+gdscv2:350,Pancreatic Carcinoma
+gdscv2:351,Ovarian Carcinoma
+gdscv2:352,Pancreatic Carcinoma
+gdscv2:354,Chronic Myelogenous Leukemia
+gdscv2:355,Bladder Carcinoma
+gdscv2:359,Non-Small Cell Lung Carcinoma
+gdscv2:360,Mesothelioma
+gdscv2:363,Non-Small Cell Lung Carcinoma
+gdscv2:364,Breast Carcinoma
+gdscv2:365,Burkitt's Lymphoma
+gdscv2:366,Other Solid Cancers
+gdscv2:368,Gastric Carcinoma
+gdscv2:370,Non-Small Cell Lung Carcinoma
+gdscv2:371,Squamous Cell Lung Carcinoma
+gdscv2:377,Head and Neck Carcinoma
+gdscv2:379,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:38,Colorectal Carcinoma
+gdscv2:381,Cervical Carcinoma
+gdscv2:382,Gastric Carcinoma
+gdscv2:384,Glioma
+gdscv2:385,Plasma Cell Myeloma
+gdscv2:386,Cervical Carcinoma
+gdscv2:387,Acute Myeloid Leukemia
+gdscv2:388,Head and Neck Carcinoma
+gdscv2:389,Other Sarcomas
+gdscv2:39,Other Solid Cancers
+gdscv2:390,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:393,Thyroid Gland Carcinoma
+gdscv2:40,Other Solid Cancers
+gdscv2:403,Esophageal Carcinoma
+gdscv2:405,Pancreatic Carcinoma
+gdscv2:406,Bladder Carcinoma
+gdscv2:409,Esophageal Carcinoma
+gdscv2:410,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:411,Thyroid Gland Carcinoma
+gdscv2:412,Oral Cavity Carcinoma
+gdscv2:413,Glioma
+gdscv2:414,Oral Cavity Carcinoma
+gdscv2:415,Colorectal Carcinoma
+gdscv2:416,Ewing's Sarcoma
+gdscv2:418,Acute Myeloid Leukemia
+gdscv2:422,Ovarian Carcinoma
+gdscv2:423,Acute Myeloid Leukemia
+gdscv2:424,Acute Myeloid Leukemia
+gdscv2:426,Esophageal Squamous Cell Carcinoma
+gdscv2:427,Esophageal Carcinoma
+gdscv2:428,Plasma Cell Myeloma
+gdscv2:429,Ovarian Carcinoma
+gdscv2:43,Gastric Carcinoma
+gdscv2:431,Ovarian Carcinoma
+gdscv2:432,Ovarian Carcinoma
+gdscv2:433,T-Lymphoblastic Leukemia
+gdscv2:434,Pancreatic Carcinoma
+gdscv2:435,Ovarian Carcinoma
+gdscv2:436,T-Lymphoblastic Leukemia
+gdscv2:439,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:444,Ewing's Sarcoma
+gdscv2:445,Esophageal Squamous Cell Carcinoma
+gdscv2:447,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:448,Other Blood Cancers
+gdscv2:45,Kidney Carcinoma
+gdscv2:456,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:457,B-Lymphoblastic Leukemia
+gdscv2:458,Non-Small Cell Lung Carcinoma
+gdscv2:459,Glioblastoma
+gdscv2:46,Colorectal Carcinoma
+gdscv2:460,Oral Cavity Carcinoma
+gdscv2:462,Non-Small Cell Lung Carcinoma
+gdscv2:463,Non-Small Cell Lung Carcinoma
+gdscv2:466,Squamous Cell Lung Carcinoma
+gdscv2:467,Small Cell Lung Carcinoma
+gdscv2:468,Glioblastoma
+gdscv2:469,Small Cell Lung Carcinoma
+gdscv2:47,T-Lymphoblastic Leukemia
+gdscv2:470,Small Cell Lung Carcinoma
+gdscv2:471,Oral Cavity Carcinoma
+gdscv2:472,Gastric Carcinoma
+gdscv2:473,Melanoma
+gdscv2:474,Neuroblastoma
+gdscv2:475,Mesothelioma
+gdscv2:476,Mesothelioma
+gdscv2:479,Thyroid Gland Carcinoma
+gdscv2:48,Other Solid Cancers
+gdscv2:480,Pancreatic Carcinoma
+gdscv2:481,Pancreatic Carcinoma
+gdscv2:482,Neuroblastoma
+gdscv2:483,Glioblastoma
+gdscv2:484,Ovarian Carcinoma
+gdscv2:485,Acute Myeloid Leukemia
+gdscv2:486,Esophageal Carcinoma
+gdscv2:487,Rhabdomyosarcoma
+gdscv2:488,Esophageal Squamous Cell Carcinoma
+gdscv2:489,B-Lymphoblastic Leukemia
+gdscv2:490,Squamous Cell Lung Carcinoma
+gdscv2:491,Non-Small Cell Lung Carcinoma
+gdscv2:492,Breast Carcinoma
+gdscv2:493,Breast Carcinoma
+gdscv2:494,Colorectal Carcinoma
+gdscv2:495,Chronic Myelogenous Leukemia
+gdscv2:496,Osteosarcoma
+gdscv2:497,Pancreatic Carcinoma
+gdscv2:498,Other Blood Cancers
+gdscv2:499,Glioma
+gdscv2:500,Breast Carcinoma
+gdscv2:501,Melanoma
+gdscv2:51,Non-Cancerous
+gdscv2:528,Osteosarcoma
+gdscv2:529,Glioblastoma
+gdscv2:531,Squamous Cell Lung Carcinoma
+gdscv2:532,Oral Cavity Carcinoma
+gdscv2:533,Oral Cavity Carcinoma
+gdscv2:534,Oral Cavity Carcinoma
+gdscv2:535,Biliary Tract Carcinoma
+gdscv2:536,Hepatocellular Carcinoma
+gdscv2:537,Osteosarcoma
+gdscv2:538,Osteosarcoma
+gdscv2:539,Thyroid Gland Carcinoma
+gdscv2:54,Squamous Cell Lung Carcinoma
+gdscv2:540,Hepatocellular Carcinoma
+gdscv2:541,Hepatocellular Carcinoma
+gdscv2:542,Hepatocellular Carcinoma
+gdscv2:543,Glioma
+gdscv2:544,Kidney Carcinoma
+gdscv2:545,Kidney Carcinoma
+gdscv2:547,Squamous Cell Lung Carcinoma
+gdscv2:55,Other Solid Cancers
+gdscv2:550,Pancreatic Carcinoma
+gdscv2:551,Pancreatic Carcinoma
+gdscv2:552,Neuroblastoma
+gdscv2:554,Neuroblastoma
+gdscv2:555,Acute Myeloid Leukemia
+gdscv2:557,Acute Myeloid Leukemia
+gdscv2:559,Other Solid Cancers
+gdscv2:56,Esophageal Carcinoma
+gdscv2:561,Oral Cavity Carcinoma
+gdscv2:562,Ovarian Carcinoma
+gdscv2:566,Small Cell Lung Carcinoma
+gdscv2:567,Breast Carcinoma
+gdscv2:570,Ewing's Sarcoma
+gdscv2:573,Breast Carcinoma
+gdscv2:574,Breast Carcinoma
+gdscv2:575,T-Cell Non-Hodgkin's Lymphoma
+gdscv2:576,Pancreatic Carcinoma
+gdscv2:577,Pancreatic Carcinoma
+gdscv2:578,Bladder Carcinoma
+gdscv2:579,Bladder Carcinoma
+gdscv2:58,Endometrial Carcinoma
+gdscv2:580,Other Sarcomas
+gdscv2:582,Gastric Carcinoma
+gdscv2:583,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:585,Colorectal Carcinoma
+gdscv2:586,Colorectal Carcinoma
+gdscv2:587,Glioblastoma
+gdscv2:589,Breast Carcinoma
+gdscv2:59,Acute Myeloid Leukemia
+gdscv2:590,Breast Carcinoma
+gdscv2:591,Cervical Carcinoma
+gdscv2:592,Other Sarcomas
+gdscv2:593,Cervical Carcinoma
+gdscv2:594,Mesothelioma
+gdscv2:595,Acute Myeloid Leukemia
+gdscv2:596,Other Blood Cancers
+gdscv2:599,Non-Small Cell Lung Carcinoma
+gdscv2:60,Non-Small Cell Lung Carcinoma
+gdscv2:601,Non-Small Cell Lung Carcinoma
+gdscv2:603,Non-Small Cell Lung Carcinoma
+gdscv2:604,Non-Small Cell Lung Carcinoma
+gdscv2:606,Non-Small Cell Lung Carcinoma
+gdscv2:607,Non-Small Cell Lung Carcinoma
+gdscv2:608,Squamous Cell Lung Carcinoma
+gdscv2:609,Small Cell Lung Carcinoma
+gdscv2:61,Non-Cancerous
+gdscv2:610,Squamous Cell Lung Carcinoma
+gdscv2:611,Non-Small Cell Lung Carcinoma
+gdscv2:612,Small Cell Lung Carcinoma
+gdscv2:614,Non-Small Cell Lung Carcinoma
+gdscv2:617,Endometrial Carcinoma
+gdscv2:63,Plasma Cell Myeloma
+gdscv2:631,T-Lymphoblastic Leukemia
+gdscv2:632,Glioblastoma
+gdscv2:633,Breast Carcinoma
+gdscv2:634,Osteosarcoma
+gdscv2:635,Melanoma
+gdscv2:636,Cervical Carcinoma
+gdscv2:637,Other Solid Cancers
+gdscv2:638,Bladder Carcinoma
+gdscv2:640,Glioblastoma
+gdscv2:642,Non-Small Cell Lung Carcinoma
+gdscv2:643,Non-Small Cell Lung Carcinoma
+gdscv2:644,Non-Small Cell Lung Carcinoma
+gdscv2:645,Non-Small Cell Lung Carcinoma
+gdscv2:646,Non-Small Cell Lung Carcinoma
+gdscv2:647,Non-Small Cell Lung Carcinoma
+gdscv2:648,Non-Small Cell Lung Carcinoma
+gdscv2:649,Small Cell Lung Carcinoma
+gdscv2:65,Glioma
+gdscv2:650,Small Cell Lung Carcinoma
+gdscv2:652,Non-Small Cell Lung Carcinoma
+gdscv2:653,Non-Small Cell Lung Carcinoma
+gdscv2:657,Non-Small Cell Lung Carcinoma
+gdscv2:658,Small Cell Lung Carcinoma
+gdscv2:659,Small Cell Lung Carcinoma
+gdscv2:66,Neuroblastoma
+gdscv2:660,Squamous Cell Lung Carcinoma
+gdscv2:662,Small Cell Lung Carcinoma
+gdscv2:663,Non-Small Cell Lung Carcinoma
+gdscv2:664,Non-Small Cell Lung Carcinoma
+gdscv2:666,Mesothelioma
+gdscv2:667,Other Solid Cancers
+gdscv2:668,Colorectal Carcinoma
+gdscv2:67,Non-Small Cell Lung Carcinoma
+gdscv2:676,Melanoma
+gdscv2:677,Rhabdomyosarcoma
+gdscv2:678,Melanoma
+gdscv2:679,Head and Neck Carcinoma
+gdscv2:68,Small Cell Lung Carcinoma
+gdscv2:681,Non-Small Cell Lung Carcinoma
+gdscv2:683,Breast Carcinoma
+gdscv2:684,Acute Myeloid Leukemia
+gdscv2:686,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:687,Head and Neck Carcinoma
+gdscv2:688,Ovarian Carcinoma
+gdscv2:689,Head and Neck Carcinoma
+gdscv2:69,Esophageal Carcinoma
+gdscv2:690,Melanoma
+gdscv2:691,Other Solid Cancers
+gdscv2:692,Other Sarcomas
+gdscv2:693,Burkitt's Lymphoma
+gdscv2:694,Breast Carcinoma
+gdscv2:695,Breast Carcinoma
+gdscv2:696,Breast Carcinoma
+gdscv2:697,Breast Carcinoma
+gdscv2:698,Breast Carcinoma
+gdscv2:699,Acute Myeloid Leukemia
+gdscv2:70,Rhabdomyosarcoma
+gdscv2:700,Other Sarcomas
+gdscv2:701,Acute Myeloid Leukemia
+gdscv2:702,Colorectal Carcinoma
+gdscv2:703,Non-Small Cell Lung Carcinoma
+gdscv2:704,Non-Small Cell Lung Carcinoma
+gdscv2:705,Non-Small Cell Lung Carcinoma
+gdscv2:706,Non-Small Cell Lung Carcinoma
+gdscv2:707,Non-Small Cell Lung Carcinoma
+gdscv2:708,Small Cell Lung Carcinoma
+gdscv2:709,Non-Small Cell Lung Carcinoma
+gdscv2:710,Non-Small Cell Lung Carcinoma
+gdscv2:711,Squamous Cell Lung Carcinoma
+gdscv2:712,Colorectal Carcinoma
+gdscv2:715,Kidney Carcinoma
+gdscv2:716,Colorectal Carcinoma
+gdscv2:717,Colorectal Carcinoma
+gdscv2:718,Colorectal Carcinoma
+gdscv2:719,Colorectal Carcinoma
+gdscv2:720,Colorectal Carcinoma
+gdscv2:723,Breast Carcinoma
+gdscv2:73,Biliary Tract Carcinoma
+gdscv2:731,Bladder Carcinoma
+gdscv2:732,Non-Small Cell Lung Carcinoma
+gdscv2:733,Ewing's Sarcoma
+gdscv2:734,Gastric Carcinoma
+gdscv2:735,Breast Carcinoma
+gdscv2:736,Pancreatic Carcinoma
+gdscv2:737,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:738,Thyroid Gland Carcinoma
+gdscv2:739,Breast Carcinoma
+gdscv2:740,Breast Carcinoma
+gdscv2:741,Cervical Carcinoma
+gdscv2:742,Melanoma
+gdscv2:743,Burkitt's Lymphoma
+gdscv2:745,Bladder Carcinoma
+gdscv2:746,Thyroid Gland Carcinoma
+gdscv2:747,Breast Carcinoma
+gdscv2:748,Breast Carcinoma
+gdscv2:749,Pancreatic Carcinoma
+gdscv2:750,Melanoma
+gdscv2:751,Neuroblastoma
+gdscv2:753,Colorectal Carcinoma
+gdscv2:754,Melanoma
+gdscv2:755,Cervical Carcinoma
+gdscv2:757,Ovarian Carcinoma
+gdscv2:758,Other Solid Cancers
+gdscv2:759,Pancreatic Carcinoma
+gdscv2:760,Glioblastoma
+gdscv2:761,Small Cell Lung Carcinoma
+gdscv2:762,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:763,Cervical Carcinoma
+gdscv2:764,Other Sarcomas
+gdscv2:765,Glioma
+gdscv2:766,Breast Carcinoma
+gdscv2:767,Breast Carcinoma
+gdscv2:768,Ovarian Carcinoma
+gdscv2:769,Ovarian Carcinoma
+gdscv2:771,Burkitt's Lymphoma
+gdscv2:772,Melanoma
+gdscv2:773,Melanoma
+gdscv2:799,Breast Carcinoma
+gdscv2:802,Thyroid Gland Carcinoma
+gdscv2:803,Thyroid Gland Carcinoma
+gdscv2:805,Chronic Myelogenous Leukemia
+gdscv2:808,Oral Cavity Carcinoma
+gdscv2:809,Oral Cavity Carcinoma
+gdscv2:810,Other Solid Cancers
+gdscv2:811,Kidney Carcinoma
+gdscv2:812,Chondrosarcoma
+gdscv2:813,Esophageal Squamous Cell Carcinoma
+gdscv2:814,Breast Carcinoma
+gdscv2:815,Small Cell Lung Carcinoma
+gdscv2:816,Pancreatic Carcinoma
+gdscv2:818,T-Cell Non-Hodgkin's Lymphoma
+gdscv2:820,Bladder Carcinoma
+gdscv2:821,T-Lymphoblastic Leukemia
+gdscv2:822,Acute Myeloid Leukemia
+gdscv2:823,Neuroblastoma
+gdscv2:824,Hodgkin's Lymphoma
+gdscv2:825,Esophageal Squamous Cell Carcinoma
+gdscv2:826,Non-Small Cell Lung Carcinoma
+gdscv2:827,Small Cell Lung Carcinoma
+gdscv2:829,Melanoma
+gdscv2:830,Melanoma
+gdscv2:840,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:843,Bladder Carcinoma
+gdscv2:844,Glioblastoma
+gdscv2:846,Thyroid Gland Carcinoma
+gdscv2:847,Bladder Carcinoma
+gdscv2:848,Kidney Carcinoma
+gdscv2:849,Breast Carcinoma
+gdscv2:850,Ovarian Carcinoma
+gdscv2:852,Chronic Myelogenous Leukemia
+gdscv2:853,Breast Carcinoma
+gdscv2:854,Glioblastoma
+gdscv2:855,Other Blood Cancers
+gdscv2:857,Non-Small Cell Lung Carcinoma
+gdscv2:858,Hodgkin's Lymphoma
+gdscv2:859,Breast Carcinoma
+gdscv2:860,Melanoma
+gdscv2:861,Melanoma
+gdscv2:865,Other Blood Cancers
+gdscv2:866,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:867,B-Lymphoblastic Leukemia
+gdscv2:868,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:869,T-Lymphoblastic Leukemia
+gdscv2:870,Acute Myeloid Leukemia
+gdscv2:871,Esophageal Squamous Cell Carcinoma
+gdscv2:872,Esophageal Squamous Cell Carcinoma
+gdscv2:873,Esophageal Squamous Cell Carcinoma
+gdscv2:874,Esophageal Squamous Cell Carcinoma
+gdscv2:875,Esophageal Squamous Cell Carcinoma
+gdscv2:876,Esophageal Squamous Cell Carcinoma
+gdscv2:877,Esophageal Squamous Cell Carcinoma
+gdscv2:879,Melanoma
+gdscv2:880,Small Cell Lung Carcinoma
+gdscv2:882,Prostate Carcinoma
+gdscv2:887,Esophageal Carcinoma
+gdscv2:889,Bladder Carcinoma
+gdscv2:893,Ovarian Carcinoma
+gdscv2:895,Squamous Cell Lung Carcinoma
+gdscv2:896,Non-Small Cell Lung Carcinoma
+gdscv2:898,Small Cell Lung Carcinoma
+gdscv2:899,Non-Small Cell Lung Carcinoma
+gdscv2:900,Non-Small Cell Lung Carcinoma
+gdscv2:901,Small Cell Lung Carcinoma
+gdscv2:902,Other Solid Cancers
+gdscv2:903,Other Solid Cancers
+gdscv2:905,Non-Small Cell Lung Carcinoma
+gdscv2:906,Small Cell Lung Carcinoma
+gdscv2:908,Small Cell Lung Carcinoma
+gdscv2:909,Small Cell Lung Carcinoma
+gdscv2:910,Plasma Cell Myeloma
+gdscv2:911,Gastric Carcinoma
+gdscv2:912,Gastric Carcinoma
+gdscv2:913,Ovarian Carcinoma
+gdscv2:914,Pancreatic Carcinoma
+gdscv2:915,B-Cell Non-Hodgkin's Lymphoma
+gdscv2:917,Bladder Carcinoma
+gdscv2:918,Oral Cavity Carcinoma
+gdscv2:919,Oral Cavity Carcinoma
+gdscv2:920,Oral Cavity Carcinoma
+gdscv2:921,Ewing's Sarcoma
+gdscv2:922,Hepatocellular Carcinoma
+gdscv2:923,Other Sarcomas
+gdscv2:924,Melanoma
+gdscv2:925,Melanoma
+gdscv2:927,Squamous Cell Lung Carcinoma
+gdscv2:928,Neuroblastoma
+gdscv2:929,Neuroblastoma
+gdscv2:930,Neuroblastoma
+gdscv2:931,Neuroblastoma
+gdscv2:932,Other Solid Cancers
+gdscv2:934,Cervical Carcinoma
+gdscv2:935,Bladder Carcinoma
+gdscv2:940,Other Solid Cancers
+gdscv2:942,Hepatocellular Carcinoma
+gdscv2:945,Breast Carcinoma
+gdscv2:948,Glioma
+gdscv2:950,Other Solid Cancers
+gdscv2:951,Gastric Carcinoma
+gdscv2:955,Hepatocellular Carcinoma
+gdscv2:956,Hepatocellular Carcinoma
+gdscv2:958,Colorectal Carcinoma
+gdscv2:959,Burkitt's Lymphoma
+gdscv2:960,Pancreatic Carcinoma
+gdscv2:961,B-Lymphoblastic Leukemia
+gdscv2:963,T-Lymphoblastic Leukemia
+gdscv2:964,Glioma
+gdscv2:966,Pancreatic Carcinoma
+gdscv2:967,Other Sarcomas
+gdscv2:968,Cervical Carcinoma
+gdscv2:969,Bladder Carcinoma
+gdscv2:973,Other Sarcomas
+gdscv2:974,Osteosarcoma
+gdscv2:976,Glioblastoma
+gdscv2:977,Bladder Carcinoma
+gdscv2:980,Ovarian Carcinoma
+gdscv2:981,Glioma
+gdscv2:982,Glioblastoma
+gdscv2:983,Breast Carcinoma
+gdscv2:984,Breast Carcinoma
+gdscv2:985,Other Sarcomas

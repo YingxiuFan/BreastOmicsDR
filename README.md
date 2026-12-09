@@ -4,15 +4,15 @@ BreastOmicsDR predicts drug response in held-out breast cancer cell lines from G
 
 ## 📦 Data
 
-Download `breastomicsdr-gdscv2.tar.gz` from the **BreastOmicsDR Zenodo record** (DOI and download URL pending deposit). Save the archive under this repository's `datasets/` directory. The bundle includes the curated cohort, gene order, cell and drug identities, frozen molecular vectors, and the 15 frozen fold contracts.
+The GDSCv2 reproduction data are included in [`datasets/gdscv2/`](datasets/gdscv2) and are ready to use after cloning. The [dataset documentation](datasets/README.md) describes the curated cohort, frozen molecular vectors, and 15 fold contracts.
 
-From the repository root:
+To verify the extracted data from the repository root:
 
 ```bash
-tar -xzf datasets/breastomicsdr-gdscv2.tar.gz -C datasets
+(cd datasets/gdscv2 && sha256sum -c SHA256SUMS)
 ```
 
-`datasets/gdscv2/responses.parquet` should now exist. The curated cohort contains 696 cell lines, 147 compounds, and 25,695 retained drug responses. Its BRCA subset contains 45 cell lines, 124 compounds, and 1,658 responses. The frozen molecular vectors are sufficient for training and evaluation.
+The curated cohort contains 696 cell lines, 147 compounds, and 25,695 retained drug responses. Its BRCA subset contains 45 cell lines, 124 compounds, and 1,658 responses. The frozen molecular vectors are sufficient for training and evaluation.
 
 ## ⚙️ Environment
 

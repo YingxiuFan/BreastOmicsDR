@@ -1,0 +1,17 @@
+{
+  "kind": "molformer",
+  "dimension": 768,
+  "frozen": true,
+  "cache_sha256": "808395b535b457d494cc413c5f26225759eec194ce63ed0f961271b4b74bf2a2",
+  "model_id": "ibm-research/MoLFormer-XL-both-10pct",
+  "revision": "compat-v4",
+  "weights_sha256": "0795977fe7192c4acdaf052f0e8464af57bc4bb59211271c5e61aaba2637b9c6",
+  "encoder_frozen": true,
+  "pooling": "pooler_output",
+  "pretrained_smiles_policy": "RDKit canonical, isomeric information removed",
+  "input_smiles_policy": "project canonical isomeric SMILES; tokenizer covers [C@H]/[C@@H]//\\\\",
+  "max_length": 202,
+  "truncation": "truncate_and_record_never_drop",
+  "batch_size": 256,
+  "aligned_sha256": "ef67e15eee823177dc1239ac82cd4c5075f6f7d20cf503153bb6a4cd381170c0"
+}
